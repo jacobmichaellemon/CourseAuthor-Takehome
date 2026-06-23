@@ -33,6 +33,6 @@ The syntax for List Comprehension is as follows:
 
 ## Assigment
 Our inventory in BootScape is full of random items and we want to be able to easily see all of our dragon items that we have in our inventory in all upper case. 
-Finish the upper_and_filter_dragon() function using list comprension so that is only returns dragon items in all upper case. 
+Finish the upper_and_filter_dragon() function using list comprension so that it only returns items that conatin the word "dragon" in all upper case. 
 
 Use pythons built in list function .upper to capitalize all the items.
